@@ -145,7 +145,7 @@ export default function ReviewsSection() {
           className="flex flex-wrap items-end justify-between gap-3"
         >
           <div>
-            <p className="text-[#8C6239] text-xs font-medium tracking-widest uppercase">
+            <p className="text-[#8C6239] text-sm sm:text-base font-semibold tracking-widest uppercase">
               GOOGLE REVIEWS
             </p>
             <h2 className="font-serif text-[#231F1D] text-2xl sm:text-3xl font-semibold mt-1">

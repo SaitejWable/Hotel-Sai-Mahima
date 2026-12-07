@@ -255,13 +255,13 @@ export const ROOMS = [
 export const GUEST_REVIEWS = [
   {
     name: 'Sankalp Naidu',
-    tag: 'Family',
+    tag: null,
     quote:
       'The entire property, including the rooms, is exceptionally clean and well-maintained. The hospitality and service were outstanding... It is a very kids-friendly hotel, and within easy walking distance from the temple.',
   },
   {
     name: 'Anish Mody (Mumbai)',
-    tag: 'Family',
+    tag: null,
     quote:
       'The rooms are very neat, clean, and well-maintained. The staff is extremely polite and helpful. Very close to the holy Sai Baba Temple with parking available.',
   },
@@ -273,7 +273,7 @@ export const GUEST_REVIEWS = [
   },
   {
     name: 'Rohit Tukrul',
-    tag: 'Holiday',
+    tag: null,
     quote:
       "A luxury place to stay. Had a great experience—the rooms were very clean and top-notch service. Must book a stay when visiting Shirdi; it's just 200m away from Samadhi Mandir.",
   },
@@ -297,19 +297,19 @@ export const GUEST_REVIEWS = [
   },
   {
     name: 'Anu PR',
-    tag: 'Friends',
+    tag: null,
     quote:
       'Clean rooms, great service, friendly staff, excellent breakfast. The best thing is walkable distance to Sai temple.',
   },
   {
     name: 'Rohan Singh',
-    tag: 'Repeat Guest',
+    tag: null,
     quote:
       'Amazing service, stayed here for the 2nd time with my family. Clean and spacious room with very good price.',
   },
   {
     name: 'Saish',
-    tag: 'Holiday',
+    tag: null,
     quote:
       'Hotel Sai Mahima is clean, comfortable, and very close to Sai Baba Temple, making darshan very convenient. A great choice for a peaceful stay in Shirdi.',
   },

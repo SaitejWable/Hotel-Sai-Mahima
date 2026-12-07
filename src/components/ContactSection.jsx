@@ -37,7 +37,7 @@ export default function ContactSection() {
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.55, ease: 'easeOut' }}
         >
-          <p className="text-[#8C6239] text-xs font-medium tracking-widest uppercase">
+          <p className="text-[#8C6239] text-sm sm:text-base font-semibold tracking-widest uppercase">
             GET IN TOUCH
           </p>
           <h2 className="font-serif text-[#231F1D] text-2xl sm:text-3xl font-semibold mt-1">

@@ -254,7 +254,7 @@ export default function HeroSection({ isIntroComplete, onIntroComplete, onOpenBo
           </div>
         </motion.div>
 
-        {/* Premium Brand-Load Intro Typography Overlay (Fraunces + Title Case) */}
+        {/* Premium Brand-Load Intro Typography Overlay (Urbanist + Title Case) */}
         <AnimatePresence>
           {!isIntroComplete && (
             <motion.div
@@ -291,7 +291,7 @@ export default function HeroSection({ isIntroComplete, onIntroComplete, onOpenBo
                       ? { duration: 1.05, ease: [0.22, 1, 0.36, 1] }
                       : { duration: 0.78, ease: [0.22, 1, 0.36, 1] }
                   }
-                  className="font-display font-bold text-4xl sm:text-6xl md:text-7xl tracking-wide text-[#FAF8F5] leading-tight will-change-transform"
+                  className="font-hero font-bold text-[46px] sm:text-[76px] md:text-[92px] leading-tight tracking-tight text-[#FAF8F5] will-change-transform"
                 >
                   Hotel Sai Mahima
                 </motion.div>
@@ -308,7 +308,7 @@ export default function HeroSection({ isIntroComplete, onIntroComplete, onOpenBo
                       ? { duration: 0.85, delay: 0.25, ease: 'easeOut' }
                       : { duration: 0.4, ease: 'easeOut' }
                   }
-                  className="font-display font-semibold text-lg sm:text-2xl tracking-[0.25em] text-[#C5A267] mt-3"
+                  className="font-hero font-semibold text-[23px] sm:text-[31px] tracking-[0.22em] text-[#C5A267] mt-3"
                 >
                   <motion.span
                     animate={{ opacity: [0.78, 1, 0.78] }}
@@ -324,7 +324,7 @@ export default function HeroSection({ isIntroComplete, onIntroComplete, onOpenBo
 
         {/* Hero Content Overlay */}
         <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-6 md:pb-7">
-          {/* Commanding Hero Brand Title in Fraunces */}
+          {/* Commanding Hero Brand Title in Urbanist */}
           <motion.h1
             ref={headlineRef}
             initial={false}
@@ -334,7 +334,7 @@ export default function HeroSection({ isIntroComplete, onIntroComplete, onOpenBo
               delay: introPhase === 'docking' ? 0.45 : 0,
               ease: 'easeOut',
             }}
-            className="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-[#FAF8F5] tracking-wide leading-[1.12]"
+            className="font-hero font-semibold tracking-tight text-4xl sm:text-5xl md:text-6xl text-[#FAF8F5] leading-[1.12]"
           >
             Hotel Sai Mahima, Shirdi
           </motion.h1>

@@ -51,7 +51,7 @@ export default function Navbar({ isIntroComplete, onOpenBooking }) {
           <button
             type="button"
             onClick={handleScrollTop}
-            className="font-navbrand text-[#231F1D] font-bold tracking-tight text-xl md:text-2xl text-left cursor-pointer active:scale-95 transition-transform whitespace-nowrap"
+            className="font-navbrand text-[#231F1D] font-bold tracking-tight text-[22px] md:text-[26px] text-left cursor-pointer active:scale-95 transition-transform whitespace-nowrap"
             aria-label="Hotel Sai Mahima - Scroll to top"
           >
             Hotel Sai Mahima
@@ -65,7 +65,7 @@ export default function Navbar({ isIntroComplete, onOpenBooking }) {
                   key={link.href}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.href)}
-                  className="text-sm font-medium text-[#231F1D] hover:text-[#8C6239] transition-colors relative py-1"
+                  className="text-[15px] md:text-base font-medium text-[#231F1D] hover:text-[#8C6239] transition-colors relative py-1"
                 >
                   {link.label}
                 </a>
